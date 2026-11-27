@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel = "stylesheet" type = "text/css" href = "style.css">
+    <title>Title</title>
+</head>
+<body>
+<main class = "card">
+    <p class = "brand">COMMUNITY</p>
+    <h1>Register</h1>
+    <p class = "subtitle">Join us!</p>
+    <form id="register-form" novalidate>
+        <div class = "field">
+            <label>Username</label>
+            <input type = "text" id = "username" placeholder="John">
+            <small id = "username-error" class="error"></small>
+        </div>
+
+        <div class = "field">
+            <label>Email</label>
+            <input type = "email" id = "email" placeholder="example@gmail.com">
+            <small id = "email-error" class="error"></small>
+        </div>
+
+        <div class = "field">
+            <label>Password</label>
+            <div class = "password-row">
+                <input type = "password" id = "password" placeholder = "At least 8 characters">
+                <button id = "toggle-password" class="toggle" type = "button">👀</button>
+            </div>
+            <small id = "password-error" class="error"></small>
+            <div class = "strength-track"><div class = "strength-bar"></div></div>
+            <small id = "strength-text">Safety</small>
+        </div>
+
+        <div class = "field">
+            <label>Repeat password</label>
+            <input id="confirm-password" type = "password" placeholder = "Password once more">
+            <small id = "confirm-error" class="error"></small>
+        </div>
+
+
+        <div class = "field">
+            <label class = "terms"><input id = "terms"  type="checkbox">I agree with super puper conditions </label>
+            <small id = "terms-error" class="error"></small>
+        </div>
+
+        <button class = "submit" type = "submit">Register</button>
+        <p id="result"></p>
+    </form>
+</main>
+
+
+
+
+
+<script src="script.js" defer></script>
+</body>
+</html>
